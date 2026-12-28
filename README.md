@@ -1,10 +1,10 @@
 # GitHub Site
 
-The GitHub repository I use to host the site which contains my portfolio.
+The GitHub repo used to host my website.
 
 ## Site link
 
-https://portfolio.sphericalsky.com/
+### https://portfolio.sphericalsky.com/
 
 ## License
 
