@@ -4,7 +4,7 @@ The GitHub repo used to host my website.
 
 ## Site link
 
-### https://portfolio.sphericalsky.com/
+### https://sphericalsky.com/
 
 ## License
 
