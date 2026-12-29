@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>Benjamin (Ben) LaShell's Website</title>
+    <meta name="author" contents="Benjamin (Ben) LaShell" />
+    <meta
+      name="description"
+      content="The site sphericalsky.com is used to host Benjamin (Ben) LaShell's portfolio and other useful information." />
+    <link rel="icon" href="images/drawing.svg" />
+  </head>
+  <body>
+    <h1>
+        <img
+            src="images/drawing-1.svg"
+            alt="A circular icon"
+            width=1000 />
+    </h1>
+    <p>
+        <a href="https://github.com/BenjaminSLS" title="GitHub profile link">GitHub</a>
+        <a href="https://www.linkedin.com/in/benjamin-lashell/" title="LinkedIn profile link">LinkedIn</a>
+        Initial testing for the website I will use for my portfolio
+    </p>
+  </body>
+</html>

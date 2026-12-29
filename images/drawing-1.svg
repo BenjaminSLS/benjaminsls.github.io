@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<!-- Created with Inkscape (http://www.inkscape.org/) -->
+
+<svg
+   width="1920"
+   height="1080"
+   viewBox="0 0 1920 1080"
+   version="1.1"
+   id="svg1"
+   inkscape:version="1.4.4 (dcaf3e7d9e, 2026-05-05)"
+   sodipodi:docname="drawing-1.svg"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns:xlink="http://www.w3.org/1999/xlink"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview1"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:document-units="px"
+     inkscape:zoom="0.49167323"
+     inkscape:cx="922.36057"
+     inkscape:cy="574.5686"
+     inkscape:window-width="1904"
+     inkscape:window-height="981"
+     inkscape:window-x="20"
+     inkscape:window-y="20"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="layer1" />
+  <defs
+     id="defs1">
+    <linearGradient
+       id="linearGradient2"
+       inkscape:collect="always">
+      <stop
+         style="stop-color:#0096ff;stop-opacity:1;"
+         offset="0"
+         id="stop2" />
+      <stop
+         style="stop-color:#0096ff;stop-opacity:0;"
+         offset="1"
+         id="stop3" />
+    </linearGradient>
+    <rect
+       x="608.07972"
+       y="426.90528"
+       width="708.03803"
+       height="341.52423"
+       id="rect1" />
+    <linearGradient
+       inkscape:collect="always"
+       xlink:href="#linearGradient2"
+       id="linearGradient3"
+       x1="527.79774"
+       y1="124.39504"
+       x2="2076.8098"
+       y2="124.39504"
+       gradientUnits="userSpaceOnUse" />
+  </defs>
+  <g
+     inkscape:label="Layer 1"
+     inkscape:groupmode="layer"
+     id="layer1">
+    <path
+       style="fill:#00ffff;fill-opacity:0;stroke:#0064ff;stroke-width:53.2718;stroke-dasharray:none;stroke-opacity:1"
+       id="path2-1"
+       sodipodi:type="arc"
+       sodipodi:cx="-480.00009"
+       sodipodi:cy="240.11836"
+       sodipodi:rx="213.36334"
+       sodipodi:ry="93.418884"
+       sodipodi:start="3.1415927"
+       sodipodi:end="6.2831853"
+       sodipodi:arc-type="arc"
+       d="m -693.36343,240.11836 a 213.36334,93.418884 0 0 1 213.36334,-93.41888 213.36334,93.418884 0 0 1 213.36334,93.41888"
+       sodipodi:open="true"
+       transform="rotate(-90)" />
+    <ellipse
+       style="fill:#008080;fill-opacity:0;stroke:#0096ff;stroke-width:53.2669;stroke-dasharray:none;stroke-opacity:1"
+       id="path1"
+       cx="240.00002"
+       cy="-479.99997"
+       rx="213.36656"
+       ry="213.36653"
+       transform="scale(1,-1)" />
+    <path
+       style="fill:#00ffff;fill-opacity:0;stroke:#00c8ff;stroke-width:52.9151;stroke-dasharray:none;stroke-opacity:1"
+       id="path2"
+       sodipodi:type="arc"
+       sodipodi:cx="-480.00009"
+       sodipodi:cy="-240.11836"
+       sodipodi:rx="213.54233"
+       sodipodi:ry="93.597969"
+       sodipodi:start="3.1415927"
+       sodipodi:end="6.2831853"
+       sodipodi:arc-type="arc"
+       d="m -693.54242,-240.11836 a 213.54233,93.597969 0 0 1 213.54233,-93.59797 213.54233,93.597969 0 0 1 213.54233,93.59797"
+       sodipodi:open="true"
+       transform="matrix(0,-1,-1,0,0,0)" />
+    <text
+       xml:space="preserve"
+       style="font-style:normal;font-variant:normal;font-weight:normal;font-stretch:normal;font-size:206.516px;font-family:System-ui;-inkscape-font-specification:System-ui;writing-mode:lr-tb;direction:ltr;fill:#0096ff;fill-opacity:1;stroke:#0064ff;stroke-width:12;stroke-dasharray:none;stroke-opacity:1"
+       x="666.11035"
+       y="466.54398"
+       id="text2"
+       transform="scale(0.81535289,1.2264628)"><tspan
+         sodipodi:role="line"
+         id="tspan2"
+         x="666.11035"
+         y="466.54398"
+         style="fill:#0096ff;fill-opacity:1;stroke:#0064ff;stroke-width:12;stroke-dasharray:none;stroke-opacity:1">SPHERICAL SKY</tspan></text>
+  </g>
+</svg>
