@@ -3,64 +3,73 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>SphericalSky</title>
+  <title>SphericalSky Portfolio Site</title>
   <link rel="icon" href="images/favicon-16x16.png">
-  <style>
-    body { font-family: system-ui, sans-serif; line-height: 1.6; margin: 0; }
-    main { max-width: 46rem; margin: 3rem auto; padding: 0 1rem; }
-    article { border: 1px solid; border-radius: 0.75rem; padding: 1rem; margin-bottom: 1rem; }
-    article h3 { margin-top: 0; }
 
-    header {
+  <style>
+    body {
+      font-family: system-ui, sans-serif;
+      line-height: 1.6;
+      margin: 0;
+    }
+
+    main {
+      max-width: 46rem;
+      margin: 3rem auto;
+      padding: 0 1rem;
+    }
+
+    header h1 img {
       display: block;
-      align-items: center;
-      justify-content: center;
-      max-width: 75%;
+      max-width: 100%;
       height: auto;
+    }
+
+    article {
+      border: 1px solid;
+      border-radius: 0.75rem;
+      padding: 1rem;
+      margin-bottom: 1rem;
+    }
+
+    article h3 {
+      margin-top: 0;
     }
   </style>
 </head>
 <body>
   <main>
     <header>
-        <img src="images/drawing-1.svg" alt="The site logo">
-        <h1>Benjamin (Ben) LaShell's  Portfolio Site</h1>
+      <h1>
+        <img
+          src="images/drawing-1.svg"
+          alt="The site icon and title."
+          width="750">
+      </h1>
+
+      <p>Benjamin (Ben) LaShell, A student building and managing reproducible systems and software with Python and Nix — tools others can actually use.</p>
+      <p><a href="https://github.com/BenjaminSLS">My GitHub profile</a></p>
     </header>
-    
-    <p>Benjamin (Ben) LaShell, A student building and managing reproducible systems and software with Python and Nix — tools others can actually use.</p>
-    <p><a href="https://github.com/BenjaminSLS">My GitHub profile</a></p>
 
     <section aria-labelledby="projects-heading">
       <h2 id="projects-heading">Projects</h2>
 
       <article>
         <h3>NixOS-Build</h3>
-        <p>Built a Python CLI that generates machine-specific settings and activates the configuration after a successful system build.</p>
-        <a href="https://github.com/BenjaminSLS/NixOS-Build">Python System Build Application</a>
-      </article>
-
-      <article>
-        <h3>Ideal-Awareness-Concept</h3>
-        <p>Wrote and refined prompts for an AI-generated Godot driving prototype, manually tested camera and traffic behavior, and used bug reports to guide revisions and verify fixes.</p>
-        <a href="https://github.com/BenjaminSLS/Ideal-Awareness-Concept">Godot Game Built with AI</a>
+        <p>A project that utilizes flakes and Python to create an initial system and home manager configuration.</p>
+        <a href="https://github.com/BenjaminSLS/NixOS-Build">First Project on GitHub</a>
       </article>
 
       <article>
         <h3>NixOS</h3>
-        <p>Defined system packages, services, and user settings with Nix Flakes and Home Manager, pinning dependencies in flake.lock.</p>
-        <a href="https://github.com/BenjaminSLS/NixOS">NixOS System Configuration</a>
+        <p>NixOS sysyem files that are available to anyone.</p>
+        <a href="https://github.com/BenjaminSLS/NixOS">Second Project on GitHub</a>
       </article>
 
       <article>
         <h3>CLI-Escape</h3>
-        <p>Built a Python terminal game with case-insensitive navigation by room name or menu number.</p>
-        <a href="https://github.com/BenjaminSLS/CLI-Escape">A Python CLI Game</a>
-      </article>
-
-      <article>
-        <h3>CLI-Escape-Nix</h3>
-        <p>Added a Nix flake with pinned inputs to CLI-Escape so users can launch the Python game with “nix run .”.</p>
-        <a href="https://github.com/BenjaminSLS/CLI-Escape-Nix">CLI Escape with Nix Functionality</a>
+        <p>A command line interface escape game built with Python.</p>
+        <a href="https://github.com/BenjaminSLS/CLI-Escape">Third Project on GitHub</a>
       </article>
     </section>
   </main>
